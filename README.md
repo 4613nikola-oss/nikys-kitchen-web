@@ -54,10 +54,13 @@ Na webu: odkazy z receptů a článků vedou do appky (stránka Aplikace) a do o
 
 ## Co na webu je
 
-- **Recepty** – 17 receptů ve třech kategoriích, každý s fotkou, hledání (zvládne i překlepy), filtry podle jídla a alergenů, recept na 1 porci s přepočtem porcí i kcal, odškrtávání surovin při vaření, alergeny (14 podle EU), varianty po dnech, tisk do PDF, tip od maskota Tečky
-- **Články** – krátce „v kostce“, víc po rozkliknutí, se zdroji
-- **Obchod** – 7 produktů z databáze (plán, e-booky, kuchařka, kurz online a kurz naživo), formulář „Mám zájem“, ukázky zdarma; **newsletter** s dárkem (Startovací knížka v PDF) – přihlášky jdou přes Make do Google tabulky
-- **Vzhled** – vlastní ikonky, maskot Tečka v tenké lince jako logo, pozadí s jemným bylinkovým vzorem, mikroanimace (respektují „omezit pohyb“)
+- **Úvod** – „Zpravodaj zdravé kuchyně“: titulek se zvýrazněným slovem, počty receptů a článků, Komiks dne s Tečkou
+- **Recepty** – 29 receptů ve třech kategoriích, každý s fotkou, hledání (zvládne i překlepy), filtry podle jídla a alergenů, recept na 1 porci s přepočtem porcí i kcal, bílkoviny, odškrtávání surovin při vaření, alergeny (14 podle EU), varianty po dnech, tisk do PDF, tip od maskota Tečky
+- **Detail receptu** – příběh receptu, náročnost jako obličej s tečkami, „Pro koho“, postup s fotkami a ikonkami kroků (čas a teplota zvýrazněné), tlačítko „Přidat do nákupu“, které pošle suroviny do appky, podobné recepty a články k tématu
+- **Od babičky** – stránka s recepty podle babiččiných receptur
+- **Články** – 6 delších článků s rámečky „Víš, že…?“, tipy a recepty v textu, filtr podle cíle (Fit / Normal / Svaly) a hashtagy, Tečka podle tématu, se zdroji
+- **Obchod** – 7 produktů z databáze (plán, e-booky, kuchařka, kurz online a kurz naživo), formulář „Mám zájem“, ukázky zdarma, listování knihou; **newsletter** s dárkem (Startovací knížka v PDF) – přihlášky jdou přes Make do Google tabulky
+- **Vzhled** – novinový a komiksový styl (tmavé obrysy, komiksová okénka s bublinou), vlastní ikonky místo emoji, maskot Tečka v tenké lince jako logo, mikroanimace (respektují „omezit pohyb“)
 - **Aplikace, O mně** – představení dalších částí
 - **Ochrana soukromí a prohlášení o přístupnosti** – vlastní stránky, odkaz v patičce
 - Čeština a angličtina (`/cs/`, `/en/`), responzivní, přístupnost (WCAG), SEO (mapa webu, náhledy při sdílení, data receptů pro Google), maskot Tečka
@@ -70,7 +73,13 @@ Na webu: odkazy z receptů a článků vedou do appky (stránka Aplikace) a do o
 
 | Recept na počítači | Přehled receptů |
 |---|---|
-| ![Recept Koláč od Niky: suroviny s přepočtem porcí, postup s fotkami, alergeny](docs/ukazky/web-recept.webp) | ![Přehled receptů s hledáním a filtry podle kategorie, jídla a alergenů](docs/ukazky/web-recepty.webp) |
+| ![Recept Koláč od Niky: čas, porce, kcal, bílkoviny, náročnost a alergeny](docs/ukazky/web-recept.webp) | ![Přehled receptů s hledáním a filtry podle kategorie, jídla a alergenů](docs/ukazky/web-recepty.webp) |
+
+| Postup s fotkami kroků | Články |
+|---|---|
+| ![Suroviny s přepočtem porcí a postup s fotkami, zvýrazněnou teplotou a ikonkou kroku](docs/ukazky/web-recept-postup.webp) | ![Články: komiksové okénko, filtr podle cíle a hashtagy](docs/ukazky/web-clanky.webp) |
+
+![Článek Kolik toho sníst](docs/ukazky/web-clanek.webp)
 
 | Obchod | Detail produktu |
 |---|---|
@@ -84,9 +93,9 @@ Na webu: odkazy z receptů a článků vedou do appky (stránka Aplikace) a do o
 
 Fotky receptů jsou zatím ilustrační fotky s volnou licencí (Openverse/Flickr, CC0, Public Domain a CC BY). Autor a licence jsou u každé fotky na stránce receptu.
 
-| Web v mobilu | Recept v mobilu | Appka: Můj den |
-|---|---|---|
-| ![Úvodní stránka v mobilu s maskotem Tečkou](docs/ukazky/web-mobil.webp) | ![Recept v mobilu s časem, porcemi a kcal](docs/ukazky/web-recept-mobil.webp) | ![Appka rozdělí denní příjem do jídel a navrhne recepty](docs/ukazky/appka-den.webp) |
+| Web v mobilu | Recept v mobilu | Appka: Můj den | Appka: nákup z receptu |
+|---|---|---|---|
+| ![Úvodní stránka v mobilu](docs/ukazky/web-mobil.webp) | ![Recept v mobilu s časem, porcemi a kcal](docs/ukazky/web-recept-mobil.webp) | ![Appka rozdělí denní příjem do jídel a navrhne recepty](docs/ukazky/appka-den.webp) | ![Nákupní seznam v appce podle skupin v obchodě](docs/ukazky/appka-nakup.webp) |
 
 ## Jak to funguje uvnitř
 
@@ -111,8 +120,8 @@ flowchart LR
 |---|---|
 | ![Seznam tabulek v Admineru](docs/ukazky/databaze-tabulky.webp) | ![Pohled appka_recepty: recepty v podobě, jakou potřebuje appka](docs/ukazky/databaze-appka.webp) |
 
-**Tabulky:** `recepty`, `recepty_texty` (cs/en), `suroviny`, `alergeny` + `recepty_alergeny` (14 alergenů EU), `clanky`, `clanky_texty`, `recepty_clanky`, 
-ewsletter`, obchod (`produkty`, `produkty_texty`, `slevove_kody`, `objednavky`, `objednavky_polozky`) a pohled `appka_recepty`.
+**Tabulky:** `recepty`, `recepty_texty` (cs/en), `suroviny`, `alergeny` + `recepty_alergeny` (14 alergenů EU), `clanky`, `clanky_texty`, `recepty_clanky`, `newsletter`, obchod (`produkty`, `produkty_texty`, `slevove_kody`, `objednavky`, `objednavky_polozky`) a pohled `appka_recepty`.
+
 ## Spuštění
 
 Všechno se spouští **jen v Dockeru**, nic se neinstaluje do Windows.
@@ -168,5 +177,5 @@ public/            favicon, obrázky receptů
 * **Fáze 0 (hotovo):** nastavení, Docker, struktura, jazyky, barvy a písma
 * **Fáze 1 (hotovo, první verze):** recepty, články, design, maskot
 * **Databáze (hotovo):** PostgreSQL v Dockeru, web i appka čtou recepty z jedné databáze
-* **Dál:** doladění podle Figmy, SEO, ochrana soukromí a přístupnost, newsletter
-* **Později:** appka uvnitř webu, obchod, přihlášení
+* **Hotovo:** SEO, ochrana soukromí a přístupnost, newsletter, obchod s ukázkami, novinový a komiksový vzhled, delší články, propojení receptů s appkou (nákupní seznam)
+* **Později:** appka uvnitř webu, placený prodej, přihlášení i na webu
