@@ -528,6 +528,9 @@
           "Where: with Supabase, on servers in the European Union. Every signed-in user can only see their own data – the database itself enforces this.",
           "How long: as long as you have the account. The “Delete account” button in the app deletes the account and all its data immediately and permanently.",
           "The “Download my data” button gives you a copy of everything in your account at any time.",
+          "We only send tips and reminders by email to people who tick a separate consent box in their account. Signing up alone is not consent. You can withdraw it with one click.",
+          "Records: we log when you signed up, gave or withdrew email consent, downloaded your data and deleted your account – so we can show that we handle your data properly.",
+          "Feedback in the app (hearts and a comment) can be anonymous; for signed-in users the account is attached. Only Niky reads it.",
           "To sign in, the app loads the Supabase library from jsDelivr (a file delivery network), which sees your device's IP address. It is not loaded without an account."
         ]
       },

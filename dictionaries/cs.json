@@ -528,6 +528,9 @@
           "Kde: u služby Supabase, na serverech v Evropské unii. Každý přihlášený vidí jen svoje data – hlídá to přímo databáze.",
           "Jak dlouho: dokud účet máš. Tlačítkem „Smazat účet“ v appce smažeš účet i všechna data v něm hned a natrvalo.",
           "Tlačítkem „Stáhnout moje data“ si kdykoli stáhneš kopii všeho, co v účtu je.",
+          "Tipy a připomínky e-mailem posíláme jen tomu, kdo k tomu v účtu zaškrtne zvláštní souhlas. Samotná registrace souhlas není. Souhlas zrušíš jedním kliknutím.",
+          "Evidence: zapisujeme si, kdy ses registroval/a, kdy jsi dal/a nebo zrušil/a souhlas s e-maily, stáhl/a si data a smazal/a účet – abychom mohli doložit, že s údaji zacházíme správně.",
+          "Zpětná vazba v appce (srdíčka a komentář) může být i anonymní; u přihlášených se připojí účet. Čte ji jen Niky.",
           "Pro přihlášení appka načte knihovnu Supabase ze služby jsDelivr (síť pro doručování souborů) – ta uvidí IP adresu tvého zařízení. Bez účtu se nenačítá."
         ]
       },
